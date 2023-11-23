@@ -1,6 +1,7 @@
 # Welcome to the Groot Wiki!
 
-**Groot** is a collection of root based analysis tools aim to solve common problems' often seen in data collected in low-energy nuclear physics experiments.</br>
+**Groot** is a collection of root based analysis tools aim to solve common problems' often seen in data collected in low-energy nuclear physics experiments.
+
 Currently still a work in progress, but slowly becoming useful.
 
 ## Getting Started
