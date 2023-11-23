@@ -1,16 +1,7 @@
 # Welcome to the Groot Wiki!
 
-**Groot** is a Mac-compatible version of GRUTinizer, meticulously crafted to simplify the analysis of data using common mathematical methods.
-
-## Overview
-
-Groot stands as a user-friendly and efficient tool tailored for ROOT users, providing a seamless experience in data analysis. Whether you're a seasoned data scientist or a beginner exploring the world of analytics, Groot is designed to cater to your needs.
-
-## Key Features
-
-- **Mac Compatibility:** Groot is optimized to run seamlessly on Mac operating systems, ensuring a smooth and reliable performance.
-- **User-Friendly Interface:** Our intuitive interface makes data analysis accessible to users of all levels. From basic operations to advanced analytics, Groot strives to simplify the process.
-- **Common Mathematical Methods:** Groot comes equipped with a comprehensive set of common mathematical methods, empowering users to analyze data with ease and precision.
+**Groot** is a collection of root based analysis tools aim to solve common problems' often seen in data collected in low-energy nuclear physics experiments.
+Currently still a work in progress, but slowly becoming useful.
 
 ## Getting Started
 
