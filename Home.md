@@ -4,7 +4,7 @@
 
 ## Overview
 
-Groot stands as a user-friendly and efficient tool tailored for Mac users, providing a seamless experience in data analysis. Whether you're a seasoned data scientist or a beginner exploring the world of analytics, Groot is designed to cater to your needs.
+Groot stands as a user-friendly and efficient tool tailored for ROOT users, providing a seamless experience in data analysis. Whether you're a seasoned data scientist or a beginner exploring the world of analytics, Groot is designed to cater to your needs.
 
 ## Key Features
 
