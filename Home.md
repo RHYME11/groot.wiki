@@ -10,5 +10,5 @@ To embark on your journey with Groot, follow these simple steps in the terminal:
 
 1. **Download:** git clone https://github.com/RHYME11/groot
 2. **Install:** ./doMake.sh
-3. **Analyze data:** ./bin/groot
+3. **Analyze data:** ./bin/groot -g
 
