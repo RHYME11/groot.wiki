@@ -4,3 +4,4 @@
 - [[Getting Started]]
 - [[GUI Mode]]
 - [[Hot Keys]]
+- [[Optional Plugins]]

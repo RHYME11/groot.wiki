@@ -11,6 +11,7 @@ This wiki documents the current user-facing behavior. It is intentionally compac
 | [[Getting Started]] | Build Groot, configure the CERN ROOT environment, launch the executable, and understand startup input files. |
 | [[GUI Mode]] | Use the Histomatic GUI, including its buttons, draw controls, tree browser, information panel, and current placeholders. |
 | [[Hot Keys]] | Reference all currently defined keyboard and mouse controls for Groot canvases. |
+| [[Optional Plugins]] | Configure optional plugins, use their Histomatic actions, and understand interactive sessions and cleanup behavior. |
 
 ## Overview
 
@@ -22,6 +23,7 @@ The current wiki focuses on:
 - Required CERN ROOT setup.
 - GUI controls that are currently connected in the source code.
 - Keyboard and mouse actions that are currently handled by Groot canvases.
+- Optional plugin discovery, actions, and interactive behavior.
 
 ## Current Scope
 
@@ -30,6 +32,7 @@ The current wiki focuses on:
 | Build and startup | Documented in [[Getting Started]]. |
 | GUI controls | Documented in [[GUI Mode]]. |
 | Keyboard and mouse controls | Documented in [[Hot Keys]]. |
+| Optional plugins | Documented in [[Optional Plugins]]. |
 | Undefined GUI buttons or incomplete options | Listed as placeholders or partial implementations. |
 
 ## Notes

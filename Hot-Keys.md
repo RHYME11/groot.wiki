@@ -42,7 +42,7 @@ This page lists keyboard and mouse controls currently defined in the Groot canva
 | `g` | 1D histogram with at least two primary markers | Run `GausFit(...)` over the marked range. |
 | `g` | 2D histogram with cut markers | Create a `TCutG` gate from the cut markers, add it to the histogram, and clear markers. |
 | `m` | Histogram | Remove all markers from the current histogram. |
-| `n` | Histogram | Clear residuals, remove `TF1` functions, remove markers, clear sum-of-weights errors, and remove peaks for `GH1D`. |
+| `n` | Histogram | Clear residuals, remove `TF1` functions, remove markers, clear sum-of-weights errors, remove peaks for `GH1D`, and ask loaded plugins to remove their drawing artifacts. |
 | `o` | Histogram | Unzoom the X axis. For 2D histograms, also unzoom the Y axis. |
 | `p` | 1D projection from `GH2D` with exactly two primary markers | Draw a projection over the marked range. If a valid background range exists, use it for background-subtracted projection. |
 | `r` | `GH1D` | Toggle residual display. |
